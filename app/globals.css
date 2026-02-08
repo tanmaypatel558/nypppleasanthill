@@ -1,0 +1,710 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS for the pizza app */
+
+/* Mobile responsiveness - Always 2 columns on mobile */
+@media (max-width: 768px) {
+  /* General mobile optimizations */
+  .container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+  
+  .menu-card {
+    border-radius: 0.5rem;
+  }
+  
+  .menu-card .menu-item-image {
+    height: 160px;
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 640px) {
+  /* Optimize card content for small screens */
+  .menu-card .menu-item-image {
+    height: 140px;
+  }
+  
+  .menu-card {
+    min-height: 320px;
+  }
+  
+  .menu-card .card-title {
+    font-size: 0.875rem;
+    line-height: 1.2;
+  }
+  
+  .menu-card .card-description {
+    font-size: 0.75rem;
+    line-height: 1.2;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  
+  /* Optimize mobile buttons for 2-column layout */
+  .menu-card button {
+    padding: 0.25rem 0.5rem !important;
+    height: 1.75rem !important;
+    font-size: 0.6875rem !important;
+  }
+  
+  .menu-card .card-footer {
+    padding: 0.5rem !important;
+    margin-top: 4px !important;
+  }
+  
+  /* Price text optimization */
+  .menu-card .text-lg {
+    font-size: 1rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .menu-card .menu-item-image {
+    height: 120px;
+  }
+  
+  .menu-card {
+    min-height: 300px;
+  }
+  
+  .menu-card .card-title {
+    font-size: 0.75rem;
+    line-height: 1.1;
+  }
+  
+  .menu-card button {
+    padding: 0.2rem 0.4rem !important;
+    height: 1.5rem !important;
+    font-size: 0.625rem !important;
+    margin-top: 0 !important;
+    white-space: nowrap !important;
+  }
+  
+  .menu-card button span {
+    font-size: 0.625rem !important;
+  }
+}
+
+/* Ensure price and button stay on the same row on small screens */
+@media (max-width: 640px) {
+  .menu-card .flex.items-center.justify-between {
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+  }
+}
+
+/* Menu card styles */
+.menu-card {
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+/* Button styling - ensure white text and icons */
+.menu-card button {
+  color: white !important;
+}
+
+.menu-card button span {
+  color: white !important;
+}
+
+/* Enhanced rounded borders for buttons */
+.rounded-lg {
+  border-radius: 0.75rem;
+}
+
+.rounded-xl {
+  border-radius: 1rem;
+}
+
+/* Responsive pizza grid styling */
+@media (min-width: 768px) and (max-width: 1023px) {
+  /* Tablet: Show 2 columns */
+  .hidden.md\\:grid.grid-cols-6 {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 1rem;
+  }
+  
+  .menu-card .menu-item-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .menu-card {
+    min-height: 450px;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  /* Large tablet/Small desktop: Show 3 columns */
+  .hidden.md\\:grid.grid-cols-6 {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 1rem;
+  }
+  
+  .menu-card .menu-item-image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+  }
+  
+  .menu-card {
+    min-height: 440px;
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1535px) {
+  /* Desktop: Show 4 columns */
+  .hidden.md\\:grid.grid-cols-6 {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 1rem;
+  }
+  
+  .menu-card .menu-item-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+  
+  .menu-card {
+    min-height: 420px;
+  }
+  
+  .menu-card .card-title {
+    font-size: 1rem;
+    line-height: 1.2;
+    min-height: 2.4rem;
+  }
+  
+  .menu-card .card-description {
+    font-size: 0.875rem;
+    line-height: 1.3;
+  }
+}
+
+@media (min-width: 1536px) {
+  /* Large desktop: Show 6 columns */
+  .hidden.md\\:grid.grid-cols-6 {
+    grid-template-columns: repeat(6, 1fr) !important;
+    gap: 1rem;
+  }
+  
+  .menu-card .menu-item-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+  
+  .menu-card {
+    min-height: 420px;
+  }
+  
+  .menu-card .card-title {
+    font-size: 1rem;
+    line-height: 1.2;
+    min-height: 2.4rem;
+  }
+  
+  .menu-card .card-description {
+    font-size: 0.875rem;
+    line-height: 1.3;
+  }
+}
+
+.menu-card:hover {
+  transform: translateY(-2px);
+}
+
+.menu-item-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 0.5rem 0.5rem 0 0;
+}
+
+/* Custom badge scroll effect */
+.custom-badge-scroll {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.custom-badge-scroll:hover {
+  transform: scale(1.05);
+}
+
+/* Cart modify bottom bar styles */
+.cart-modify-bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  background: white;
+  border-top: 1px solid #e5e7eb;
+  box-shadow: 0 -4px 6px -1px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+.cart-modify-bottom-bar .add-to-cart-btn {
+  height: 56px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  padding: 1rem 2rem;
+  min-width: 140px;
+}
+
+/* Dialog content padding for mobile */
+[data-radix-dialog-content] .space-y-6 {
+  padding-bottom: 8rem;
+}
+
+/* Force visibility for debugging */
+.cart-modify-bottom-bar {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+[data-radix-dialog-content] .cart-modify-bottom-bar {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+/* Animation for fade-in */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.5s ease-out;
+}
+
+/* Header logo styles */
+.header-logo {
+  width: 60px;
+  height: 24px;
+  object-fit: contain;
+}
+
+@media (min-width: 640px) {
+  .header-logo {
+    width: 80px;
+    height: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .header-logo {
+    width: 100px;
+    height: 40px;
+  }
+}
+
+.cart-header-logo {
+  width: 60px;
+  height: 24px;
+}
+
+@media (min-width: 640px) {
+  .cart-header-logo {
+    width: 80px;
+    height: 32px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .cart-header-logo {
+    width: 100px;
+    height: 40px;
+  }
+}
+
+/* Header styles */
+.header-hidden {
+  transform: translateY(-100%);
+  transition: transform 0.3s ease;
+}
+
+.header-cart-btn {
+  position: relative;
+}
+
+.cart-notification {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: #dc2626;
+  color: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 2px solid white;
+}
+
+.cart-notification.show {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.cart-notification.hidden {
+  opacity: 0;
+  transform: scale(0);
+}
+
+/* Cart page styles */
+.cart-page-container {
+  padding-top: 4rem;
+}
+
+.cart-card {
+  transition: all 0.3s ease;
+}
+
+.cart-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.checkout-form-card {
+  transition: all 0.3s ease;
+}
+
+/* Responsive text sizes */
+@media (max-width: 640px) {
+  .cart-header-title {
+    font-size: 1rem;
+  }
+}
+
+/* Button hover effects */
+.hover\:scale-102:hover {
+  transform: scale(1.02);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Hero Section Styles */
+.hero-section {
+  position: relative;
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #1e40af 100%);
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,.6) !important;
+  z-index: 10;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 20;
+  text-align: center;
+  color: white;
+  max-width: 800px;
+  padding: 0 2rem;
+}
+
+.hero-logo {
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+  transition: transform 0.3s ease;
+}
+
+.hero-logo:hover {
+  transform: scale(1.05);
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  color: white;
+}
+
+.hero-subtitle {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  color: white;
+}
+
+.hero-description {
+  font-size: 1.25rem;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+  color: white;
+  opacity: 0.9;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.hero-buttons-row {
+  display: flex;
+  gap: 0.5rem;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 1rem;
+  width: 100%;
+}
+
+.hero-button {
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.hero-button.primary {
+  background-color: red !important;
+  color: white;
+  border: none;
+  box-shadow: 0 4px 15px rgba(220, 38, 38, 0.4);
+  min-width: 320px;
+  height: 64px;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.hero-button.primary:hover {
+  background: red;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(220, 38, 38, 0.6);
+}
+
+.hero-button.outline {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.hero-button.outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  transform: translateY(-2px);
+  border-color: white;
+}
+
+.hero-button.row {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  height: 48px;
+  width: 140px;
+  min-width: 140px;
+}
+
+/* Responsive Hero Styles */
+@media (max-width: 768px) {
+  .hero-section {
+    height: 80vh;
+    min-height: 500px;
+  }
+  
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.5rem;
+  }
+  
+  .hero-description {
+    font-size: 1rem;
+  }
+  
+  .hero-buttons-row {
+    flex-direction: row;
+    gap: 0.5rem;
+    width: 100%;
+    max-width: 280px;
+    flex-wrap: nowrap;
+  }
+  
+  .hero-button.primary {
+    min-width: 280px;
+    height: 56px;
+    font-size: 1.125rem;
+  }
+  
+  .hero-button.row {
+    width: 120px;
+    min-width: 120px;
+    height: 44px;
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.25rem;
+  }
+  
+  .hero-content {
+    padding: 0 1rem;
+  }
+}
+
+/* AI Logo Popup Styles */
+.ai-logo-popup {
+  animation: fadeInOut 4s ease-in-out;
+  z-index: 9999;
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.9);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.9);
+  }
+}
+
+/* Mobile AI Logo Popup - Larger Size */
+@media (max-width: 768px) {
+  .ai-logo-popup {
+    padding: 1rem;
+  }
+  
+  .ai-logo-popup img {
+    width: 96px;
+    height: 96px;
+  }
+}
+
+/* VapiWidget Black Background Styling */
+.vapi-widget-container {
+  position: relative;
+}
+
+.vapi-widget-container button {
+  background-color: black !important;
+  border-color: black !important;
+}
+
+.vapi-widget-container button:hover {
+  background-color: #374151 !important;
+  border-color: #374151 !important;
+}
+
+.vapi-widget-container svg {
+  color: white !important;
+}
+
+/* Desktop AI Widget - Ensure visibility */
+@media (min-width: 768px) {
+  .hidden.md\\:block {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+}
+
+/* Force pizza price colors to black */
+.text-lg.font-bold.text-black,
+.text-xl.font-bold.text-black,
+.text-3xl.font-bold.text-black {
+  color: black !important;
+}
+
+/* Force ALL price displays to black */
+[class*="text-red-600"],
+[class*="text-orange-600"],
+[class*="text-blue-600"],
+[class*="text-purple-600"],
+[class*="text-teal-600"] {
+  color: black !important;
+}
+
+/* Specific price selectors */
+span[class*="font-bold"] {
+  color: black !important;
+}
+
+/* Force black color for any price text */
+.text-lg.font-bold,
+.text-xl.font-bold,
+.text-3xl.font-bold {
+  color: black !important;
+}
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,1650 @@
+{
+  "categories": {
+    "pizzas": { "displayName": "Pizza", "order": 1 },
+    "calzones": { "displayName": "Calzones", "order": 2 },
+    "appetizers": { "displayName": "Appetizers", "order": 3 },
+    "subs": { "displayName": "Subs", "order": 4 },
+    "salads": { "displayName": "Salads", "order": 5 },
+    "pasta": { "displayName": "Pasta", "order": 6 },
+    "chickenDinners": { "displayName": "Chicken", "order": 7 },
+    "seafood": { "displayName": "Seafood", "order": 8 },
+    "desserts": { "displayName": "Desserts", "order": 9 },
+    "slidesItems": { "displayName": "Sides", "order": 10 },
+    "drinks": { "displayName": "Drinks", "order": 11 },
+    "specials": { "displayName": "Specials", "order": 12 },
+    "catering": { "displayName": "Catering", "order": 13 },
+    "wraps": { "displayName": "Wraps", "order": 14 },
+    "soups": { "displayName": "Soups", "order": 15 }
+  },
+  "products": {
+    "pizzas": [
+      {
+        "id": 1,
+        "name": "Pizza Slice",
+        "description": "Choose a slice flavor. Toppings extra per slice.",
+        "basePrice": 5.99,
+        "category": "pizza-slice",
+        "type": "slice",
+        "image": "/images/pizza/Cheese Pizza Slice.jpg",
+        "available": true,
+        "flavors": [
+          { "name": "Build Your Own", "price": 5.99, "type": "vegetarian" },
+          { "name": "Cheese", "price": 5.99, "type": "vegetarian" },
+          { "name": "Pepperoni", "price": 6.50, "type": "non-vegetarian" },
+          { "name": "Combination", "price": 7.99, "type": "non-vegetarian" },
+          { "name": "Garlic Supreme", "price": 7.99, "type": "non-vegetarian" },
+          { "name": "BBQ Chicken Supreme", "price": 7.99, "type": "non-vegetarian" },
+          { "name": "Chicken & Garlic Supreme", "price": 7.99, "type": "non-vegetarian" },
+          { "name": "Pesto Chicken Artichoke", "price": 7.99, "type": "non-vegetarian" },
+          { "name": "Pesto Chicken Garlic", "price": 7.99, "type": "non-vegetarian" },
+          { "name": "Greek Style", "price": 7.99, "type": "vegetarian" },
+          { "name": "Vegetarian Supreme", "price": 7.99, "type": "vegetarian" },
+          { "name": "Gourmet Vegetarian Supreme", "price": 7.99, "type": "vegetarian" },
+          { "name": "Eggplant", "price": 7.99, "type": "vegetarian" },
+          { "name": "All-Meat Supreme", "price": 7.99, "type": "non-vegetarian" },
+          { "name": "Margarita", "price": 7.99, "type": "vegetarian" },
+          { "name": "Hawaiian", "price": 7.00, "type": "non-vegetarian" }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Build Your Own Pizza",
+        "description": "Pick your sauce, cheese and toppings.",
+        "basePrice": 21.50,
+        "category": "pizza",
+        "type": "customizable",
+        "image": "/images/pizza/Cheese Pizza.jpg",
+        "available": true,
+        "sizeTemplate": "pizza-standard"
+      },
+      {
+        "id": 3,
+        "name": "Cheese Pizza",
+        "description": "Sauce - Red, Cheese - Mozzarella",
+        "basePrice": 21.50,
+        "category": "pizza",
+        "type": "vegetarian",
+        "image": "/images/pizza/Cheese Pizza.jpg",
+        "available": true,
+        "sizeTemplate": "pizza-standard"
+      },
+      {
+        "id": 4,
+        "name": "Pepperoni Pizza",
+        "description": "Sauce - Red, Cheese - Mozzarella, Toppings - Pepperoni",
+        "basePrice": 22.50,
+        "category": "pizza",
+        "type": "non-vegetarian",
+        "image": "/images/pizza/Pepperoni Pizza.jpg",
+        "available": true,
+        "sizeTemplate": "pizza-premium"
+      },
+      {
+        "id": 5,
+        "name": "Combination Pizza",
+        "description": "Sauce - Red, Cheese - Mozzarella, Toppings - Pepperoni, sausage, salami, mushrooms, ham, green peppers, black olives",
+        "basePrice": 27.99,
+        "category": "pizza",
+        "type": "non-vegetarian",
+        "image": "/images/pizza/Combination Pizza.jpg?v=2",
+        "available": true,
+        "sizes": [
+          { "name": "Small/12 inch", "price": 23.99 },
+          { "name": "Medium/14 inch", "price": 27.99 },
+          { "name": "Large/16 inch", "price": 30.99 },
+          { "name": "Extra Large/18 inch", "price": 34.99 },
+          { "name": "Party Size/20 inch", "price": 39.99 }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "Garlic Supreme Pizza",
+        "description": "Sauce - White garlic, Cheese - Mozzarella, Toppings - Chopped tomatoes, Italian sausage, pepperoni, mushrooms, green onions",
+        "basePrice": 27.99,
+        "category": "pizza",
+        "type": "non-vegetarian",
+        "image": "/images/pizza/Garlic Supreme Pizza.jpg",
+        "available": true,
+        "sizes": [
+          { "name": "Small/12 inch", "price": 23.99 },
+          { "name": "Medium/14 inch", "price": 27.99 },
+          { "name": "Large/16 inch", "price": 30.99 },
+          { "name": "Extra Large/18 inch", "price": 34.99 },
+          { "name": "Party Size/20 inch", "price": 39.99 }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "BBQ Chicken Supreme Pizza",
+        "description": "Sauce - Barbeque, Cheese - Mozzarella, Toppings - Chicken, mushrooms, onions, bell peppers, tomatoes",
+        "basePrice": 27.99,
+        "category": "pizza",
+        "type": "non-vegetarian",
+        "image": "/images/pizza/BBQ Chicken Supreme Pizza.jpg",
+        "available": true,
+        "sizes": [
+          { "name": "Small/12 inch", "price": 23.99 },
+          { "name": "Medium/14 inch", "price": 27.99 },
+          { "name": "Large/16 inch", "price": 30.99 },
+          { "name": "Extra Large/18 inch", "price": 34.99 },
+          { "name": "Party Size/20 inch", "price": 39.99 }
+        ]
+      },
+      {
+        "id": 8,
+        "name": "Chicken & Garlic Supreme Pizza",
+        "description": "Sauce - White garlic, Cheese - Mozzarella, Toppings - Chicken, mushrooms, red and green onions, tomatoes",
+        "basePrice": 27.99,
+        "category": "pizza",
+        "type": "non-vegetarian",
+        "image": "/images/pizza/Chicken & Garlic Supreme Pizza.jpg",
+        "available": true,
+        "sizes": [
+          { "name": "Small/12 inch", "price": 23.99 },
+          { "name": "Medium/14 inch", "price": 27.99 },
+          { "name": "Large/16 inch", "price": 30.99 },
+          { "name": "Extra Large/18 inch", "price": 34.99 },
+          { "name": "Party Size/20 inch", "price": 39.99 }
+        ]
+      },
+      {
+        "id": 9,
+        "name": "Pesto Chicken Artichoke Pizza",
+        "description": "Sauce - Red, Cheese - Mozzarella, Toppings - Chicken, pesto, garlic, fresh tomatoes, artichokes, onions, green onions",
+        "basePrice": 27.99,
+        "category": "pizza",
+        "type": "non-vegetarian",
+        "image": "/images/pizza/Pesto Chicken Artichoke Pizza.jpg",
+        "available": true,
+        "sizes": [
+          { "name": "Small/12 inch", "price": 23.99 },
+          { "name": "Medium/14 inch", "price": 27.99 },
+          { "name": "Large/16 inch", "price": 30.99 },
+          { "name": "Extra Large/18 inch", "price": 34.99 },
+          { "name": "Party Size/20 inch", "price": 39.99 }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "Pesto Chicken Garlic Pizza",
+        "description": "Sauce - White garlic mixed with pesto, Cheese - Mozzarella, Toppings - Chicken, onions, fresh tomatoes, green onions",
+        "basePrice": 27.99,
+        "category": "pizza",
+        "type": "non-vegetarian",
+        "image": "/images/pizza/Pesto Chicken Garlic Pizza.jpg",
+        "available": true,
+        "sizes": [
+          { "name": "Small/12 inch", "price": 23.99 },
+          { "name": "Medium/14 inch", "price": 27.99 },
+          { "name": "Large/16 inch", "price": 30.99 },
+          { "name": "Extra Large/18 inch", "price": 34.99 },
+          { "name": "Party Size/20 inch", "price": 39.99 }
+        ]
+      },
+      {
+        "id": 11,
+        "name": "Greek Style Pizza",
+        "description": "Sauce - Pesto, Cheese - Mozzarella, Toppings - Mushrooms, onions, green onions, sun-dried tomatoes, pepperoncini peppers, green olives, feta cheese",
+        "basePrice": 27.99,
+        "category": "pizza",
+        "type": "vegetarian",
+        "image": "/images/pizza/Greek Style Pizza.jpg",
+        "available": true,
+        "sizes": [
+          { "name": "Small/12 inch", "price": 23.99 },
+          { "name": "Medium/14 inch", "price": 27.99 },
+          { "name": "Large/16 inch", "price": 30.99 },
+          { "name": "Extra Large/18 inch", "price": 34.99 },
+          { "name": "Party Size/20 inch", "price": 39.99 }
+        ]
+      },
+      {
+        "id": 12,
+        "name": "Vegetarian Supreme Pizza",
+        "description": "Sauce - Red, Cheese - Mozzarella, Toppings - Mushrooms, olives, fresh tomatoes, onions, green peppers, garlic",
+        "basePrice": 27.99,
+        "category": "pizza",
+        "type": "vegetarian",
+        "image": "/images/pizza/Vegetarian Supreme Pizza.jpg",
+        "available": true,
+        "sizes": [
+          { "name": "Small/12 inch", "price": 23.99 },
+          { "name": "Medium/14 inch", "price": 27.99 },
+          { "name": "Large/16 inch", "price": 30.99 },
+          { "name": "Extra Large/18 inch", "price": 34.99 },
+          { "name": "Party Size/20 inch", "price": 39.99 }
+        ]
+      },
+      {
+        "id": 13,
+        "name": "Gourmet Vegetarian Supreme Pizza",
+        "description": "Sauce - White garlic, Cheese - Mozzarella, Toppings - Mushrooms, spinach, zucchini, artichokes, tomatoes, onions, green onions, fresh garlic",
+        "basePrice": 27.99,
+        "category": "pizza",
+        "type": "vegetarian",
+        "image": "/images/pizza/Gourmet Vegetarian Supreme Pizza.jpg",
+        "available": true,
+        "sizes": [
+          { "name": "Small/12 inch", "price": 23.99 },
+          { "name": "Medium/14 inch", "price": 27.99 },
+          { "name": "Large/16 inch", "price": 30.99 },
+          { "name": "Extra Large/18 inch", "price": 34.99 },
+          { "name": "Party Size/20 inch", "price": 39.99 }
+        ]
+      },
+      {
+        "id": 14,
+        "name": "Eggplant Pizza",
+        "description": "Sauce - Pesto, Cheese - Mozzarella, Toppings - Eggplant, tomatoes, red and green onions",
+        "basePrice": 27.99,
+        "category": "pizza",
+        "type": "vegetarian",
+        "image": "/images/pizza/Eggplant Pizza.jpg",
+        "available": true,
+        "sizes": [
+          { "name": "Small/12 inch", "price": 23.99 },
+          { "name": "Medium/14 inch", "price": 27.99 },
+          { "name": "Large/16 inch", "price": 30.99 },
+          { "name": "Extra Large/18 inch", "price": 34.99 },
+          { "name": "Party Size/20 inch", "price": 39.99 }
+        ]
+      },
+      {
+        "id": 15,
+        "name": "All-Meat Supreme Pizza",
+        "description": "Sauce - Red, Cheese - Mozzarella, Toppings - Salami, pepperoni, sausage, ham, linguica",
+        "basePrice": 27.99,
+        "category": "pizza",
+        "type": "non-vegetarian",
+        "image": "/images/pizza/All-Meat Supreme Pizza.jpg",
+        "available": true,
+        "sizes": [
+          { "name": "Small/12 inch", "price": 23.99 },
+          { "name": "Medium/14 inch", "price": 27.99 },
+          { "name": "Large/16 inch", "price": 30.99 },
+          { "name": "Extra Large/18 inch", "price": 34.99 },
+          { "name": "Party Size/20 inch", "price": 39.99 }
+        ]
+      },
+      {
+        "id": 16,
+        "name": "Margarita Pizza",
+        "description": "Sauce - Red, Cheese - Mozzarella, Toppings - Fresh basil, tomatoes, mozzarella, garlic",
+        "basePrice": 27.99,
+        "category": "pizza",
+        "type": "vegetarian",
+        "image": "/images/pizza/Margarita Pizza.jpg",
+        "available": true,
+        "sizes": [
+          { "name": "Small/12 inch", "price": 23.99 },
+          { "name": "Medium/14 inch", "price": 27.99 },
+          { "name": "Large/16 inch", "price": 30.99 },
+          { "name": "Extra Large/18 inch", "price": 34.99 },
+          { "name": "Party Size/20 inch", "price": 39.99 }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Hawaiian Pizza",
+        "description": "Sauce - Red, Cheese - Mozzarella, Toppings - Ham, pineapple, extra mozzarella",
+        "basePrice": 27.99,
+        "category": "pizza",
+        "type": "non-vegetarian",
+        "image": "/images/pizza/Hawaiian Pizza.jpg",
+        "available": true,
+        "sizes": [
+          { "name": "Small/12 inch", "price": 23.99 },
+          { "name": "Medium/14 inch", "price": 27.99 },
+          { "name": "Large/16 inch", "price": 30.99 },
+          { "name": "Extra Large/18 inch", "price": 34.99 },
+          { "name": "Party Size/20 inch", "price": 39.99 }
+        ]
+      }
+    ],
+    "salads": [
+      {
+        "id": 1,
+        "name": "Tossed Green Salad",
+        "description": "Romaine lettuce, carrots, onions, cucumbers and black olives with choice of dressing.",
+        "basePrice": 7.99,
+        "category": "salad",
+        "type": "vegetarian",
+        "image": "/images/salad/Tossed Green Salad.jpg",
+        "available": true
+      },
+      {
+        "id": 2,
+        "name": "Chicken Caesar Salad",
+        "description": "Grilled marinated chicken in Caesar salad dressing.",
+        "basePrice": 8.99,
+        "category": "salad",
+        "type": "non-vegetarian",
+        "image": "/images/salad/Chicken Caesar Salad.jpg",
+        "available": true
+      },
+      {
+        "id": 3,
+        "name": "Greek Salad",
+        "description": "Green olives, feta, pepperoncini, artichokes, onions, sun-dried tomatoes with choice of dressing.",
+        "basePrice": 9.99,
+        "category": "salad",
+        "type": "vegetarian",
+        "image": "/images/salad/Greek Salad.jpg",
+        "available": true
+      },
+      {
+        "id": 4,
+        "name": "Caesar Salad",
+        "description": "Romaine lettuce and croutons with homemade Caesar dressing.",
+        "basePrice": 7.99,
+        "category": "salad",
+        "type": "vegetarian",
+        "image": "/images/salad/Caesar Salad.jpg",
+        "available": true
+      },
+      {
+        "id": 5,
+        "name": "Chef's Salad",
+        "description": "Grilled salami, pepperoni, Canadian bacon and mozzarella cheese added to tossed salad. Served with a choice of dressing.",
+        "basePrice": 10.99,
+        "category": "salad",
+        "type": "non-vegetarian",
+        "image": "/images/salad/chef_salad.jpg",
+        "available": true
+      }
+    ],
+    "subs": [
+      {
+        "id": 1,
+        "name": "Chicken Breast Parmigiana Sandwich",
+        "description": "Chicken breast Parmigiana sandwich served with optional marinara or meat sauce.",
+        "basePrice": 10.99,
+        "category": "sub",
+        "type": "non-vegetarian",
+        "image": "/images/subs/Chicken Breast Parmigiana Sandwich.jpg",
+        "available": true
+      },
+      {
+        "id": 2,
+        "name": "Philly Steak Sandwich",
+        "description": "Onions and bell peppers.",
+        "basePrice": 10.99,
+        "category": "sub",
+        "type": "non-vegetarian",
+        "image": "/images/subs/Philly Steak Sandwich.jpg",
+        "available": true
+      },
+      {
+        "id": 3,
+        "name": "Eggplant Parmesan Sandwich",
+        "description": "Eggplant sandwich with a choice of sauce.",
+        "basePrice": 9.99,
+        "category": "sub",
+        "type": "vegetarian",
+        "image": "/images/subs/Eggplant Parmesan Sandwich.jpg",
+        "available": true
+      },
+      {
+        "id": 4,
+        "name": "Ham and Cheese Sandwich",
+        "description": "Ham and cheese sandwich.",
+        "basePrice": 8.99,
+        "category": "sub",
+        "type": "non-vegetarian",
+        "image": "/images/subs/Ham and Cheese Sandwich.jpg",
+        "available": true
+      },
+      {
+        "id": 5,
+        "name": "Meatball Parmigiana Sandwich",
+        "description": "Meatball sandwich with marinara or meat sauce.",
+        "basePrice": 10.99,
+        "category": "sub",
+        "type": "non-vegetarian",
+        "image": "/images/subs/Meatball Parmigiana Sandwich.jpg",
+        "available": true
+      },
+      {
+        "id": 6,
+        "name": "Pizza Sub Sandwich",
+        "description": "Salami, pepperoni, bell peppers, onions, mushrooms and and choice of sauce.",
+        "basePrice": 8.99,
+        "category": "sub",
+        "type": "non-vegetarian",
+        "image": "/images/subs/Pizza Sub Sandwich.jpg",
+        "available": true
+      }
+    ],
+    "pasta": [
+      {
+        "id": 1,
+        "name": "Spaghetti with choice of sauce",
+        "description": "Served with French bread ",
+        "basePrice": 12.99,
+        "category": "pasta",
+        "type": "customizable",
+        "image": "/images/pasta/Spaghetti with choice of sauce.jpg",
+        "available": true
+      },
+      {
+        "id": 2,
+        "name": "Ravioli with choice of sauce",
+        "description": "Served with French bread ",
+        "basePrice": 17.99,
+        "category": "pasta",
+        "type": "customizable",
+        "image": "/images/pasta/Ravioli With Bolognese Sauce.JPG",
+        "available": true
+      },
+      {
+        "id": 3,
+        "name": "Spaghetti and Ravioli",
+        "description": "Served with French bread ",
+        "basePrice": 16.99,
+        "category": "pasta",
+        "type": "customizable",
+        "image": "/images/pasta/Spaghetti and Ravioli.jpg",
+        "available": true
+      },
+      {
+        "id": 4,
+        "name": "Fettuccine Alla Pesto",
+        "description": "Served with French bread ",
+        "basePrice": 15.99,
+        "category": "pasta",
+        "type": "vegetarian",
+        "image": "/images/pasta/Fettuccine Alla Pesto.jpg",
+        "available": true
+      },
+      {
+        "id": 5,
+        "name": "Tortellini",
+        "description": "Served with French bread ",
+        "basePrice": 17.99,
+        "category": "pasta",
+        "type": "customizable",
+        "image": "/images/pasta/Tortellini.jpg",
+        "available": true
+      },
+      {
+        "id": 6,
+        "name": "Penne Alla Pollo",
+        "description": "Served with French bread ",
+        "basePrice": 17.99,
+        "category": "pasta",
+        "type": "non-vegetarian",
+        "image": "/images/pasta/Penne Alla Pollo.jpg",
+        "available": true
+      },
+      {
+        "id": 7,
+        "name": "Baked Penne",
+        "description": "Served with French bread ",
+        "basePrice": 14.99,
+        "category": "pasta",
+        "type": "vegetarian",
+        "image": "/images/pasta/Baked Penne.jpg",
+        "available": true
+      },
+      {
+        "id": 8,
+        "name": "Fettuccine Alfredo",
+        "description": "Served with French bread ",
+        "basePrice": 15.99,
+        "category": "pasta",
+        "type": "vegetarian",
+        "image": "/images/pasta/Fettuccine Alfredo.jpg",
+        "available": true
+      },
+      {
+        "id": 9,
+        "name": "Fettuccine Verde",
+        "description": "Served with French bread ",
+        "basePrice": 17.99,
+        "category": "pasta",
+        "type": "vegetarian",
+        "image": "/images/pasta/Fettuccine Verde.jpg",
+        "available": true
+      },
+      {
+        "id": 10,
+        "name": "Chicken Fettuccine/Chicken Alfredo",
+        "description": "Served with French bread ",
+        "basePrice": 17.99,
+        "category": "pasta",
+        "type": "non-vegetarian",
+        "image": "/images/pasta/Chicken Fettuccine Chicken Alfredo.jpg",
+        "available": true
+      },
+      {
+        "id": 11,
+        "name": "Baked Meat Lasagna",
+        "description": "Served with French bread ",
+        "basePrice": 17.99,
+        "category": "pasta",
+        "type": "non-vegetarian",
+        "image": "/images/pasta/Baked Meat Lasagna.jpg",
+        "available": true
+      },
+      {
+        "id": 12,
+        "name": "Eggplant Parmigiana Pasta",
+        "description": "Served with French bread ",
+        "basePrice": 15.99,
+        "category": "pasta",
+        "type": "vegetarian",
+        "image": "/images/pasta/Eggplant Parmigiana Pasta.jpg",
+        "available": true
+      }
+    ],
+    "appetizers": [
+      {
+        "id": 1,
+        "name": "Barbeque Wings",
+        "description": "Six barbeque wings served with ranch dipping sauce.",
+        "basePrice": 10.99,
+        "category": "appetizer",
+        "type": "non-vegetarian",
+        "image": "/images/appetizers/BBQ wings.png",
+        "available": true
+      },
+      {
+        "id": 3,
+        "name": "Buffalo Wings",
+        "description": "Six buffalo wings served with ranch dipping sauce.",
+        "basePrice": 10.99,
+        "category": "appetizer",
+        "type": "non-vegetarian",
+        "image": "/images/appetizers/Buffalo Wings.jpg",
+        "available": true
+      },
+      {
+        "id": 4,
+        "name": "Toasted/Fried Ravioli",
+        "description": "Eight pieces that come with a choice of meat or cheese filled. Served with marinara sauce.",
+        "basePrice": 9.99,
+        "category": "appetizer",
+        "type": "customizable",
+        "image": "/images/appetizers/Toasted Fried Ravioli.jpg",
+        "available": true,
+        "fillingsOptions": ["Cheese", "Meat"]
+      },
+      {
+        "id": 5,
+        "name": "Breadsticks",
+        "description": "Six breadsticks. Served with marinara dipping sauce.",
+        "basePrice": 9.99,
+        "category": "appetizer",
+        "type": "vegetarian",
+        "image": "/images/appetizers/Breadsticks.jpg",
+        "available": true
+      },
+      {
+        "id": 6,
+        "name": "Jalapeno Poppers",
+        "description": "Eight jalapeno poppers filled with cream cheese.",
+        "basePrice": 9.99,
+        "category": "appetizer",
+        "type": "vegetarian",
+        "image": "/images/appetizers/Jalapeno Poppers.jpg",
+        "available": true
+      },
+      {
+        "id": 7,
+        "name": "Garlic Bread",
+        "description": "Garlic bread with sprinkled herbs.",
+        "basePrice": 5.99,
+        "category": "appetizer",
+        "type": "vegetarian",
+        "image": "/images/appetizers/Garlic Bread.jpg",
+        "available": true
+      },
+      {
+        "id": 8,
+        "name": "Cheese Garlic Bread",
+        "description": "Garlic bread with sprinkled herbs.",
+        "basePrice": 6.99,
+        "category": "appetizer",
+        "type": "vegetarian",
+        "image": "/images/appetizers/Garlic Bread.jpg",
+        "available": true
+      },
+      {
+        "id": 9,
+        "name": "Garlic Fries",
+        "description": "Garlic fries.",
+        "basePrice": 6.99,
+        "category": "appetizer",
+        "type": "vegetarian",
+        "image": "/images/appetizers/Garlic Fries.jpg",
+        "available": true
+      },
+      {
+        "id": 10,
+        "name": "Crispy French Fries",
+        "description": "Crispy French fries.",
+        "basePrice": 5.99,
+        "category": "appetizer",
+        "type": "vegetarian",
+        "image": "/images/appetizers/Crispy French Fries.jpg",
+        "available": true
+      },
+      {
+        "id": 11,
+        "name": "Fried Mozzarella/Cheesy Sticks",
+        "description": "Eight mozzarella sticks served with marinara dipping sauce.",
+        "basePrice": 9.99,
+        "category": "appetizer",
+        "type": "vegetarian",
+        "image": "/images/appetizers/Fried Mozzarella Cheesy Sticks.jpg",
+        "available": true
+      },
+      {
+        "id": 12,
+        "name": "Garlic Butter Chips",
+        "description": "Garlic butter chips served with marinara dipping sauce.",
+        "basePrice": 9.99,
+        "category": "appetizer",
+        "type": "vegetarian",
+        "image": "/images/appetizers/garlic butter chips.jpg",
+        "available": true
+      },
+      {
+        "id": 2,
+        "name": "Side of Meatball",
+        "description": "2 oz meatball with marinara sauce.",
+        "basePrice": 2.99,
+        "category": "appetizer",
+        "type": "non-vegetarian",
+        "image": "/images/appetizers/Side of Meatball.jpg",
+        "available": true
+      }
+    ],
+    "desserts": [
+      {
+        "id": 1,
+        "name": "New York Cheesecake",
+        "description": "Rich and creamy New York style cheesecake.",
+        "basePrice": 6.99,
+        "category": "dessert",
+        "type": "vegetarian",
+        "image": "/images/desserts/New York Cheesecake.jpg",
+        "available": true
+      },
+      {
+        "id": 2,
+        "name": "Chocolate Cake",
+        "description": "Rich chocolate dessert.",
+        "basePrice": 6.99,
+        "category": "dessert",
+        "type": "vegetarian",
+        "image": "/images/desserts/Chocolate Cake.jpg",
+        "available": true
+      },
+      {
+        "id": 3,
+        "name": "Carrot Cake",
+        "description": "Moist cake made with carrots.",
+        "basePrice": 6.99,
+        "category": "dessert",
+        "type": "vegetarian",
+        "image": "/images/desserts/Carrot Cake.jpg",
+        "available": true
+      }
+    ],
+    "drinks": [
+      {
+        "id": 1,
+        "name": "12 oz Drink",
+        "description": "12 oz can. Choose your drink type.",
+        "basePrice": 1.99,
+        "category": "drink",
+        "type": "beverage",
+        "image": "/images/drinks/single can.jpg",
+        "available": true,
+        "sizeTemplate": "drink"
+      },
+      {
+        "id": 2,
+        "name": "2 Liter Drink",
+        "description": "2 Liter bottle. Choose your drink type.",
+        "basePrice": 5.99,
+        "category": "drink",
+        "type": "beverage",
+        "image": "/images/drinks/tow liter.jpg",
+        "available": true,
+        "sizes": [{ "name": "2 Liter", "price": 5.99 }]
+      }
+    ],
+    "specials": [
+      {
+        "id": 1,
+        "name": "Combo 1",
+        "description": "Slice of pizza with one topping, small salad and soda. Additional toppings for slice are $1.00.",
+        "basePrice": 9.99,
+        "category": "special",
+        "type": "combo",
+        "image": "/images/Specials/Combo 1.jpg",
+        "available": true,
+        "toppingConfig": {
+          "maxToppings": null,
+          "includedToppings": 1,
+          "additionalToppingPrice": 1.00
+        },
+        "uiConfig": {
+          "requiresDrink": true,
+          "defaultDrinkSize": "12 oz",
+          "defaultDrinkType": "Coke",
+          "showToppings": true,
+          "showFlavorSelector": false
+        }
+      },
+      {
+        "id": 2,
+        "name": "Combo 2",
+        "description": "Slice of any specialty pizza or a build your own slice with up to 4 toppings and soda. Additional toppings for specialty slice are $1.00.",
+        "basePrice": 8.99,
+        "category": "special",
+        "type": "combo",
+        "image": "/images/Specials/Combo 1.jpg",
+        "available": true,
+        "toppingConfig": {
+          "maxToppings": null,
+          "includedToppings": 4,
+          "additionalToppingPrice": 0.50,
+          "buildYourOwnIncludedToppings": 4,
+          "specialtyToppingPrice": 0.50
+        },
+        "uiConfig": {
+          "requiresDrink": true,
+          "defaultDrinkSize": "12 oz",
+          "defaultDrinkType": "",
+          "defaultFlavor": "Build Your Own",
+          "showToppings": true,
+          "showFlavorSelector": true
+        },
+        "flavors": [
+          { "name": "Build Your Own", "price": 5.99, "type": "vegetarian" },
+          { "name": "Cheese", "price": 5.99, "type": "vegetarian" },
+          { "name": "Pepperoni", "price": 6.50, "type": "non-vegetarian" },
+          { "name": "Combination", "price": 7.99, "type": "non-vegetarian" },
+          { "name": "Garlic Supreme", "price": 7.99, "type": "non-vegetarian" },
+          { "name": "BBQ Chicken Supreme", "price": 7.99, "type": "non-vegetarian" },
+          { "name": "Chicken & Garlic Supreme", "price": 7.99, "type": "non-vegetarian" },
+          { "name": "Pesto Chicken Artichoke", "price": 7.99, "type": "non-vegetarian" },
+          { "name": "Pesto Chicken Garlic", "price": 7.99, "type": "non-vegetarian" },
+          { "name": "Greek Style", "price": 7.99, "type": "vegetarian" },
+          { "name": "Vegetarian Supreme", "price": 7.99, "type": "vegetarian" },
+          { "name": "Gourmet Vegetarian Supreme", "price": 7.99, "type": "vegetarian" },
+          { "name": "Eggplant", "price": 7.99, "type": "vegetarian" },
+          { "name": "All-Meat Supreme", "price": 7.99, "type": "non-vegetarian" },
+          { "name": "Margarita", "price": 7.99, "type": "vegetarian" },
+          { "name": "Hawaiian", "price": 7.00, "type": "non-vegetarian" }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Pickup Special",
+        "description": "Large or extra large one topping pizza. Any additional toppings will be charged $3.00.",
+        "basePrice": 18.99,
+        "category": "special",
+        "type": "pizza",
+        "image": "/images/pizza/Cheese Pizza.jpg",
+        "available": true,
+        "toppingConfig": {
+          "maxToppings": null,
+          "includedToppings": 1,
+          "additionalToppingPrice": 3.00
+        },
+        "uiConfig": {
+          "showToppings": true,
+          "showSizeSelector": true,
+          "showFlavorSelector": false
+        },
+        "sizes": [
+          { "name": "Large/16 inch", "price": 18.99 },
+          { "name": "Extra Large/18 inch", "price": 20.99 }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "18\" Extra Large — Up to Three Toppings",
+        "description": "Extra large pizza with up to three toppings.",
+        "basePrice": 26.99,
+        "category": "special",
+        "type": "pizza",
+        "image": "/images/Specials/Two Larges.jpg",
+        "available": true,
+        "toppingConfig": {
+          "maxToppings": 3,
+          "includedToppings": 3,
+          "additionalToppingPrice": 0
+        }
+      },
+      {
+        "id": 5,
+        "name": "Pizza & Wings",
+        "description": "Medium/14 inch pizza with two toppings and one order of buffalo wings.",
+        "basePrice": 34.99,
+        "category": "special",
+        "type": "combo",
+        "image": "/images/Specials/Pizza & Wings.jpg",
+        "available": true,
+        "toppingConfig": {
+          "maxToppings": 2,
+          "includedToppings": 2,
+          "additionalToppingPrice": 0
+        }
+      },
+      {
+        "id": 6,
+        "name": "Specialty Pizza (up to 6 toppings)",
+        "description": "Specialty pizza with up to six toppings.",
+        "basePrice": 25.99,
+        "category": "special",
+        "type": "pizza",
+        "image": "/images/pizza/Cheese Pizza.jpg",
+        "available": true,
+        "toppingConfig": {
+          "maxToppings": 6,
+          "includedToppings": 6,
+          "additionalToppingPrice": 0
+        },
+        "uiConfig": {
+          "showToppings": true,
+          "showSizeSelector": true,
+          "showFlavorSelector": false
+        },
+        "sizes": [
+          { "name": "14 inch Medium", "price": 25.99 },
+          { "name": "16 inch Large", "price": 28.99 },
+          { "name": "18 inch Extra Large", "price": 30.99 }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "Lasagna Dinner for 2",
+        "description": "Two large portions of meat lasagna and garlic bread.",
+        "basePrice": 30.99,
+        "category": "special",
+        "type": "combo",
+        "image": "/images/pasta/Baked Meat Lasagna.jpg",
+        "available": true
+      },
+      {
+        "id": 8,
+        "name": "Large 16 inch One Topping + 2 Liter Soda",
+        "description": "Large one topping pizza and a 2 liter soda. Additional toppings $1.00.",
+        "basePrice": 26.99,
+        "category": "special",
+        "type": "combo",
+        "image": "/images/pizza/Large 16 inch.jpg",
+        "available": true,
+        "toppingConfig": {
+          "maxToppings": null,
+          "includedToppings": 1,
+          "additionalToppingPrice": 1.00
+        },
+        "uiConfig": {
+          "requiresDrink": true,
+          "defaultDrinkSize": "2liter",
+          "showToppings": true,
+          "showFlavorSelector": false
+        }
+      },
+      {
+        "id": 10,
+        "name": "Family Special — Two Mediums",
+        "description": "Two medium/14 inch pizzas with up to three toppings each. (Gluten free crust not available.)",
+        "basePrice": 35.99,
+        "category": "special",
+        "type": "pizza",
+        "image": "/images/Specials/Two Mediums.jpg",
+        "available": true,
+        "toppingConfig": {
+          "maxToppings": 3,
+          "includedToppings": 3,
+          "additionalToppingPrice": 0,
+          "isFamilySpecial": true,
+          "pizzaLabels": ["Pizza 1", "Pizza 2"],
+          "note": "Note: Gluten free crust not available for this special. Each pizza includes up to 3 toppings at no extra charge."
+        }
+      },
+      {
+        "id": 11,
+        "name": "Family Special — Two Larges",
+        "description": "Two large/16 inch pizzas with up to three toppings each. (Gluten free crust not available.)",
+        "basePrice": 39.99,
+        "category": "special",
+        "type": "pizza",
+        "image": "/images/Specials/Two Mediums.jpg",
+        "available": true,
+        "toppingConfig": {
+          "maxToppings": 3,
+          "includedToppings": 3,
+          "additionalToppingPrice": 0,
+          "isFamilySpecial": true,
+          "pizzaLabels": ["Pizza 1", "Pizza 2"],
+          "note": "Note: Gluten free crust not available for this special. Each pizza includes up to 3 toppings at no extra charge."
+        }
+      }
+    ],
+    "wraps": [
+      {
+        "id": 1,
+        "name": "Chicken Caesar Wrap",
+        "description": "Grilled chicken, romaine lettuce, parmesan cheese, and Caesar dressing wrapped in a flour tortilla.",
+        "basePrice": 9.99,
+        "category": "wrap",
+        "type": "non-vegetarian",
+        "image": "/images/wraps/chicken-caesar-wrap.jpg",
+        "sizes": [
+          { "name": "Regular", "price": 9.99 },
+          { "name": "Large", "price": 12.99 }
+        ],
+        "toppingConfig": {
+          "maxToppings": 2,
+          "includedToppings": 2,
+          "additionalToppingPrice": 1
+        },
+        "extrasTemplate": "WrapExtra",
+
+        "available": true
+      },
+      {
+        "id": 2,
+        "name": "Vegetarian Wrap",
+        "description": "Fresh vegetables, hummus, and feta cheese wrapped in a flour tortilla.",
+        "basePrice": 8.99,
+        "category": "wrap",
+        "type": "vegetarian",
+        "image": "/images/wraps/vegetarian-wrap.jpg",
+        "sizes": [
+          { "name": "Regular", "price": 8.99 },
+          { "name": "Large", "price": 11.99 }
+        ],
+        "extrasTemplate": "WrapExtra",
+        "toppingConfig": {
+          "maxToppings": 2,
+          "includedToppings": 2,
+          "additionalToppingPrice": 0
+        },
+        "available": true
+      },
+      {
+        "id": 3,
+        "name": "Buffalo Chicken Wrap",
+        "description": "Spicy buffalo chicken, lettuce, tomatoes, and ranch dressing wrapped in a flour tortilla.",
+        "basePrice": 10.99,
+        "category": "wrap",
+        "type": "non-vegetarian",
+        "image": "/images/wraps/buffalo-chicken-wrap.jpg",
+        "sizes": [
+          { "name": "Regular", "price": 10.99 },
+          { "name": "Large", "price": 13.99 }
+        ],
+        "extrasTemplate": "WrapExtra",
+        "toppingConfig": {
+          "maxToppings": 2,
+          "includedToppings": 2,
+          "additionalToppingPrice": 0
+        },
+        "available": true
+      }
+    ],
+    "slidesItems": [
+      {
+        "id": 1,
+        "name": "Thousand Island Dressing (cup)",
+        "description": "Thousand Island dressing (1.5 oz cup).",
+        "basePrice": 1.00,
+        "category": "slidesItems",
+        "type": "dressing",
+        "image": "/images/sides/Thousand Island Dressing.jpg",
+        "available": true
+      },
+      {
+        "id": 2,
+        "name": "Marinara (cup)",
+        "description": "Classic marinara (1.5 oz cup).",
+        "basePrice": 1.00,
+        "category": "slidesItems",
+        "type": "sauce",
+        "image": "/images/sides/Marinara.jpg",
+        "available": true
+      },
+      {
+        "id": 3,
+        "name": "Blue Cheese Dressing (cup)",
+        "description": "Blue cheese dressing (1.5 oz cup).",
+        "basePrice": 1.00,
+        "category": "slidesItems",
+        "type": "dressing",
+        "image": "/images/sides/Blue Cheese Dressing.jpg",
+        "available": true
+      },
+      {
+        "id": 4,
+        "name": "Italian Dressing (cup)",
+        "description": "Italian dressing (1.5 oz cup).",
+        "basePrice": 1.00,
+        "category": "slidesItems",
+        "type": "dressing",
+        "image": "/images/sides/Italian Dressing.jpg",
+        "available": true
+      },
+      {
+        "id": 5,
+        "name": "Ranch Dressing (cup)",
+        "description": "Ranch dressing (1.5 oz cup).",
+        "basePrice": 1.00,
+        "category": "slidesItems",
+        "type": "dressing",
+        "image": "/images/sides/Ranch Dressing.jpg",
+        "available": true
+      }
+    ],
+    "calzones": [
+      {
+        "id": 1,
+        "name": "Mozzarella, Ricotta and Spinach Calzone",
+        "description": "Filled with mozzarella, ricotta and spinach.",
+        "basePrice": 15.99,
+        "category": "calzone",
+        "type": "vegetarian",
+        "image": "/images/calzone/Calzone.jpg",
+        "available": true,
+        "sizes": [
+          { "name": "Small", "price": 15.99 },
+          { "name": "Medium", "price": 17.99 },
+          { "name": "Large", "price": 19.99 }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Mozzarella, Ricotta, Salami and Pepperoni Calzone",
+        "description": "Filled with mozzarella, ricotta, salami and pepperoni.",
+        "basePrice": 17.99,
+        "category": "calzone",
+        "type": "non-vegetarian",
+        "image": "/images/calzone/Calzone.jpg",
+        "available": true,
+        "sizes": [
+          { "name": "Small", "price": 17.99 },
+          { "name": "Medium", "price": 19.99 },
+          { "name": "Large", "price": 21.99 }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Vegetarian Special Calzone",
+        "description": "Mushrooms, onions, bell peppers, sliced tomatoes, mozzarella, ricotta, black olives, spinach.",
+        "basePrice": 22.99,
+        "category": "calzone",
+        "type": "vegetarian",
+        "image": "/images/calzone/Calzone.jpg",
+        "available": true,
+        "sizes": [
+          { "name": "Small", "price": 22.99 },
+          { "name": "Medium", "price": 24.99 },
+          { "name": "Large", "price": 27.99 }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Build Your Own Calzone",
+        "description": "Calzone with choice of toppings (additional toppings extra).",
+        "basePrice": 15.99,
+        "category": "calzone",
+        "type": "customizable",
+        "image": "/images/calzone/Calzone.jpg",
+        "available": true,
+        "sizes": [
+          { "name": "Small", "price": 15.99 },
+          { "name": "Medium", "price": 17.99 },
+          { "name": "Large", "price": 19.99 }
+        ]
+      }
+    ],
+    "chickenDinners": [
+      {
+        "id": 1,
+        "name": "Chicken Parmigiana Dinner",
+        "description": "Breaded and baked in tomato sauce and topped with mozzarella. Served with spaghetti and steamed vegetables.",
+        "basePrice": 18.99,
+        "category": "chickenDinners",
+        "type": "non-vegetarian",
+        "image": "/images/Chicken/Chicken Parmigiana Dinner.jpg",
+        "available": true
+      },
+      {
+        "id": 2,
+        "name": "Chicken Piccata Dinner",
+        "description": "Sautéed with lemon and capers in a wine butter sauce. Served with spaghetti and steamed vegetables.",
+        "basePrice": 18.99,
+        "category": "chickenDinners",
+        "type": "non-vegetarian",
+        "image": "/images/Chicken/Chicken Piccata Dinner.jpg",
+        "available": true
+      },
+      {
+        "id": 3,
+        "name": "Chicken Scallopini Dinner",
+        "description": "Sautéed with mushrooms and onions in a wine butter sauce. Served with spaghetti and steamed vegetables.",
+        "basePrice": 18.99,
+        "category": "chickenDinners",
+        "type": "non-vegetarian",
+        "image": "/images/Chicken/Chicken Scallopini Dinner.jpg",
+        "available": true
+      },
+      {
+        "id": 4,
+        "name": "Chicken Marsala Dinner",
+        "description": "Sautéed with mushrooms in a marsala wine sauce. Served with spaghetti and steamed vegetables.",
+        "basePrice": 18.99,
+        "category": "chickenDinners",
+        "type": "non-vegetarian",
+        "image": "/images/Chicken/Chicken Marsala Dinner.jpg",
+        "available": true
+      },
+      {
+        "id": 5,
+        "name": "Chicken Monterey",
+        "description": "Sautéed with onions and bell peppers in a white wine butter sauce, then baked with ham and mozzarella. Served with spaghetti and steamed vegetables.",
+        "basePrice": 19.99,
+        "category": "chickenDinners",
+        "type": "non-vegetarian",
+        "image": "/images/Chicken/Chicken Monterey.jpg",
+        "available": true
+      }
+    ],
+    "seafood": [
+      {
+        "id": 1,
+        "name": "Fresh Prawns",
+        "description": "Prawns breaded and fried. Served with spaghetti.",
+        "basePrice": 21.99,
+        "category": "seafood",
+        "type": "non-vegetarian",
+        "image": "/images/seafood/Fresh Prawns.jpg",
+        "available": true
+      },
+      {
+        "id": 2,
+        "name": "Fish and Chips",
+        "description": "Fish breaded and fried. Served with chips.",
+        "basePrice": 9.99,
+        "category": "seafood",
+        "type": "non-vegetarian",
+        "image": "/images/appetizers/Fish and Chips.jpg",
+        "available": true
+      }
+    ],
+    "catering": [
+      {
+        "id": 1,
+        "name": "Buffalo Wings",
+        "description": "Buffalo wings served with ranch dipping sauce.",
+        "basePrice": 64.99,
+        "category": "catering",
+        "type": "non-vegetarian",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizeTemplate": "catering"
+      },
+      {
+        "id": 2,
+        "name": "Mozzarella Sticks",
+        "description": "Fried mozzarella sticks served with marinara dipping sauce.",
+        "basePrice": 64.99,
+        "category": "catering",
+        "type": "vegetarian",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizes": [
+          { "name": "Half Tray", "price": 64.99 },
+          { "name": "Full Tray", "price": 109.99 }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Jalapeno Poppers",
+        "description": "Jalapeno poppers filled with cream cheese.",
+        "basePrice": 64.99,
+        "category": "catering",
+        "type": "vegetarian",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizes": [
+          { "name": "Half Tray", "price": 64.99 },
+          { "name": "Full Tray", "price": 109.99 }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Toasted Ravioli",
+        "description": "Toasted ravioli served with marinara sauce.",
+        "basePrice": 64.99,
+        "category": "catering",
+        "type": "customizable",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizes": [
+          { "name": "Half Tray", "price": 64.99 },
+          { "name": "Full Tray", "price": 109.99 }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "Spaghetti",
+        "description": "Spaghetti with choice of sauce. Served with French bread and butter.",
+        "basePrice": 59.99,
+        "category": "catering",
+        "type": "customizable",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizes": [
+          { "name": "Half Tray", "price": 59.99 },
+          { "name": "Full Tray", "price": 89.99 }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "Ravioli",
+        "description": "Ravioli with choice of sauce. Served with French bread and butter.",
+        "basePrice": 65.99,
+        "category": "catering",
+        "type": "customizable",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizes": [
+          { "name": "Half Tray", "price": 65.99 },
+          { "name": "Full Tray", "price": 105.99 }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "Alfredo",
+        "description": "Fettuccine alfredo. Served with French bread and butter.",
+        "basePrice": 55.99,
+        "category": "catering",
+        "type": "vegetarian",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizes": [
+          { "name": "Half Tray", "price": 55.99 },
+          { "name": "Full Tray", "price": 99.99 }
+        ]
+      },
+      {
+        "id": 8,
+        "name": "Chicken Fettuccine Alfredo",
+        "description": "Chicken fettuccine alfredo. Served with French bread and butter.",
+        "basePrice": 59.99,
+        "category": "catering",
+        "type": "non-vegetarian",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizes": [
+          { "name": "Half Tray", "price": 59.99 },
+          { "name": "Full Tray", "price": 109.99 }
+        ]
+      },
+      {
+        "id": 9,
+        "name": "Fettuccine Al Pesto",
+        "description": "Fettuccine alla pesto. Served with French bread and butter.",
+        "basePrice": 55.99,
+        "category": "catering",
+        "type": "vegetarian",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizes": [
+          { "name": "Half Tray", "price": 55.99 },
+          { "name": "Full Tray", "price": 89.99 }
+        ]
+      },
+      {
+        "id": 10,
+        "name": "Tortellini",
+        "description": "Tortellini with choice of sauce. Served with French bread and butter.",
+        "basePrice": 65.99,
+        "category": "catering",
+        "type": "customizable",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizes": [
+          { "name": "Half Tray", "price": 65.99 },
+          { "name": "Full Tray", "price": 109.99 }
+        ]
+      },
+      {
+        "id": 11,
+        "name": "Baked Penne",
+        "description": "Baked penne. Served with French bread and butter.",
+        "basePrice": 59.99,
+        "category": "catering",
+        "type": "vegetarian",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizes": [
+          { "name": "Half Tray", "price": 59.99 },
+          { "name": "Full Tray", "price": 99.99 }
+        ]
+      },
+      {
+        "id": 12,
+        "name": "Eggplant Parmigiana",
+        "description": "Eggplant parmigiana. Served with French bread and butter.",
+        "basePrice": 59.99,
+        "category": "catering",
+        "type": "vegetarian",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizes": [
+          { "name": "Half Tray", "price": 59.99 },
+          { "name": "Full Tray", "price": 109.99 }
+        ]
+      },
+      {
+        "id": 13,
+        "name": "Baked Meat Lasagna",
+        "description": "Baked meat lasagna. Served with French bread and butter.",
+        "basePrice": 59.99,
+        "category": "catering",
+        "type": "non-vegetarian",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizes": [
+          { "name": "Half Tray", "price": 59.99 },
+          { "name": "Full Tray", "price": 109.99 }
+        ]
+      },
+      {
+        "id": 14,
+        "name": "Greek Salad",
+        "description": "Greek salad with green olives, feta, pepperoncini, artichokes, onions, sun-dried tomatoes with choice of dressing.",
+        "basePrice": 45.99,
+        "category": "catering",
+        "type": "vegetarian",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizes": [
+          { "name": "Half Tray", "price": 45.99 },
+          { "name": "Full Tray", "price": 69.99 }
+        ]
+      },
+      {
+        "id": 15,
+        "name": "Caesar Salad",
+        "description": "Caesar salad with romaine lettuce and croutons with homemade Caesar dressing.",
+        "basePrice": 45.99,
+        "category": "catering",
+        "type": "vegetarian",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizes": [
+          { "name": "Half Tray", "price": 45.99 },
+          { "name": "Full Tray", "price": 65.99 }
+        ]
+      },
+      {
+        "id": 16,
+        "name": "Green Salad",
+        "description": "Tossed green salad with romaine lettuce, carrots, onions, cucumbers and black olives with choice of dressing.",
+        "basePrice": 35.99,
+        "category": "catering",
+        "type": "vegetarian",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizes": [
+          { "name": "Half Tray", "price": 35.99 },
+          { "name": "Full Tray", "price": 59.99 }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "Chicken Caesar Salad",
+        "description": "Chicken Caesar salad with grilled marinated chicken in Caesar salad dressing.",
+        "basePrice": 55.99,
+        "category": "catering",
+        "type": "non-vegetarian",
+        "image": "/images/logo/nyphill-new.png",
+        "available": true,
+        "sizes": [
+          { "name": "Half Tray", "price": 55.99 },
+          { "name": "Full Tray", "price": 89.99 }
+        ]
+      }
+    ],
+    "soups": [
+      {
+        "id": 1,
+        "name": "Example Soup",
+        "description": "A delicious soup example.",
+        "basePrice": 8.99,
+        "category": "soup",
+        "type": "vegetarian",
+        "image": "/images/soups/example-soup.jpg",
+        "sizes": [
+          { "name": "Small", "price": 8.99 },
+          { "name": "Medium", "price": 12.99 },
+          { "name": "Large", "price": 16.99 }
+        ],
+        "extrasTemplate": "SoupExtra",
+        "available": true
+      }
+    ]
+  },
+  "config": {
+    "toppingOptions": [
+      "Italian Sausage",
+      "Bacon",
+      "Ham",
+      "Linguica",
+      "Pepperoni",
+      "Salami",
+      "Meat Balls",
+      "Ground Beef",
+      "Mushrooms",
+      "Garlic",
+      "Tomatoes",
+      "Sun-Dried Tomatoes",
+      "Pineapple",
+      "Jalapeno",
+      "Onions",
+      "Pesto",
+      "Black Olives",
+      "Green Olives",
+      "Marinated Artichokes",
+      "Bell Peppers",
+      "Chicken",
+      "Broccoli",
+      "Spinach",
+      "Feta Cheese",
+      "Green Onions",
+      "Pepperoncinis/Banana Peppers",
+      "Eggplant",
+      "Basil",
+      "Zucchini",
+      "Mozzarella",
+      "Extra Cheese",
+      "Anchovies"
+    ],
+    "toppingPricing": {
+      "Slice": 0.5,
+      "Small/12 inch": 1.0,
+      "Medium/14 inch": 1.5,
+      "Large/16 inch": 1.75,
+      "Extra Large/18 inch": 2.0,
+      "Party Size/20 inch": 2.25
+    },
+    "sauceOptions": [
+      "Red sauce",
+      "White garlic sauce",
+      "Barbeque sauce",
+      "Pesto sauce"
+    ],
+    "crustOptions": ["Regular", "Soft", "Thin", "Thick"],
+    "specialCrustOptions": ["Gluten Free"],
+    "specialCrustPrice": 2.0,
+    "preparationOptions": ["Regular Cook", "Well Done", "Light Cook", "Take and Bake"],
+    "cheeseOptions": ["Shredded Mozzarella", "Cheese", "No Cheese"],
+    "saladDressingOptions": [
+      "Thousand Island",
+      "Bleu Cheese",
+      "Italian",
+      "Ranch",
+      "Balsamic",
+      "Homemade Caesar"
+    ],
+    "drinkTypeOptions": {
+      "12oz": [
+        "Pepsi",
+        "Diet Pepsi",
+        "Dr Pepper",
+        "Starry Lemonade",
+        "Mug root beer",
+        "Sunkist",
+        "Canada Dry Ginger Ale",
+        "Root Beer",
+        "Water"
+      ],
+      "2liter": [
+        "Pepsi",
+        "Diet Pepsi",
+        "Dr Pepper",
+        "Starry Lemonade",
+        "Mug root beer",
+        "Mountain Dew",
+        "Fanta"
+      ]
+    },
+    "drinkPricing": {
+      "12oz": 1.99,
+      "2liter": 5.99
+    },
+    "calzoneFillingOptions": [
+      "Fresh Garlic",
+      "Black Olive",
+      "Green Olive",
+      "Green Onion",
+      "Red Onion",
+      "Spinach",
+      "Pepperoncini Peppers",
+      "Jalapeno",
+      "Meatball",
+      "Chicken",
+      "Bell Pepper",
+      "Sausage",
+      "Ham",
+      "Salami",
+      "Linguica",
+      "Pepperoni",
+      "Sliced Tomato",
+      "Artichoke",
+      "Fresh Basil",
+      "Mushrooms",
+      "Fresh Mozzarella",
+      "Ricotta Cheese"
+    ],
+    "soupExtra": [
+      "Dressing",
+      "Extra Cheese",
+      "Extra Meat"
+    ],
+    "sizeTemplates": {
+      "pizza-standard": [
+        { "name": "Small/12 inch", "price": 19.50 },
+        { "name": "Medium/14 inch", "price": 21.50 },
+        { "name": "Large/16 inch", "price": 24.50 },
+        { "name": "Extra Large/18 inch", "price": 26.50 },
+        { "name": "Party Size/20 inch", "price": 30.50 }
+      ],
+      "pizza-premium": [
+        { "name": "Small/12 inch", "price": 20.50 },
+        { "name": "Medium/14 inch", "price": 22.50 },
+        { "name": "Large/16 inch", "price": 25.50 },
+        { "name": "Extra Large/18 inch", "price": 28.50 },
+        { "name": "Party Size/20 inch", "price": 31.50 }
+      ],
+      "pizza-specialty": [
+        { "name": "Small/12 inch", "price": 23.99 },
+        { "name": "Medium/14 inch", "price": 27.99 },
+        { "name": "Large/16 inch", "price": 30.99 },
+        { "name": "Extra Large/18 inch", "price": 34.99 },
+        { "name": "Party Size/20 inch", "price": 39.99 }
+      ],
+      "drink": [
+        { "name": "12 oz", "price": 1.99 },
+        { "name": "2 Liter", "price": 5.99 }
+      ],
+      "calzone": [
+        { "name": "Regular", "price": 12.99 }
+      ],
+      "catering": [
+        { "name": "Half Tray", "price": 55.99 },
+        { "name": "Full Tray", "price": 89.99 }
+      ]
+    },
+    "extras": {
+      "SoupExtra": [
+        {
+          "name": "Demo 1",
+          "sizePricing": {
+            "Small": 10.00,
+            "Medium": 15.00,
+            "Large": 20.00
+          }
+        },
+        {
+          "name": "Demo 2",
+          "sizePricing": {
+            "Small": 10.00,
+            "Medium": 15.00,
+            "Large": 20.00
+          }
+        },
+        {
+          "name": "Demo 3",
+          "sizePricing": {
+            "Small": 10.00,
+            "Medium": 15.00,
+            "Large": 20.00
+          }
+        }
+      ],
+      "WrapExtra": [
+        {
+          "name": "French Fries",
+          "sizePricing": {
+            "Regular": 3.99,
+            "Large": 5.99
+          }
+        },
+        {
+          "name": "Garlic Bread",
+          "sizePricing": {
+            "Regular": 2.99,
+            "Large": 3.99
+          }
+        },
+        {
+          "name": "Side Salad",
+          "price": 4.99
+        },
+        {
+          "name": "Extra Cheese",
+          "price": 1.50
+        },
+        {
+          "name": "Extra Chicken",
+          "sizePricing": {
+            "Regular": 3.99,
+            "Large": 4.99
+          }
+        }
+      ]
+    }
+  }
+}
